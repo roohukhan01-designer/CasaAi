@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">Casa Tiles</string>
+    <string name="brand_location">Islamabad, Pakistan</string>
+    <string name="brand_address">Plot 14, Sector F-10 Markaz, Islamabad</string>
+    <string name="brand_phone">+92 51 843 2910 · +92 300 551 2910</string>
+    <string name="brand_tagline">Tiles · Sanitary Ware · Architectural Doors</string>
+
+    <string name="nav_visualizer">Visualizer</string>
+    <string name="nav_calculator">Calculator</string>
+    <string name="nav_quote">Quote</string>
+
+    <string name="action_manage_catalog">Manage Catalog</string>
+    <string name="action_upload_photo">Upload Room Photo</string>
+    <string name="action_generate_preview">Generate AI Preview</string>
+    <string name="action_generate_summary">AI Styling Summary</string>
+    <string name="action_print_pdf">Print / Save PDF</string>
+    <string name="action_copy_whatsapp">Copy for WhatsApp</string>
+    <string name="action_share_whatsapp">Share</string>
+    <string name="action_save_quote">Save Quote</string>
+    <string name="action_new_quote">New</string>
+    <string name="action_add_item">Add Item</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+
+    <string name="cd_brand_logo">Casa Tiles Emblem</string>
+    <string name="cd_room_photo">Room preview photo</string>
+    <string name="cd_before_after_handle">Before and after comparison handle</string>
+    <string name="cd_manage_catalog">Manage catalog items</string>
+    <string name="cd_decrement">Decrease quantity</string>
+    <string name="cd_increment">Increase quantity</string>
+    <string name="cd_edit_item">Edit item</string>
+    <string name="cd_delete_item">Delete item</string>
+    <string name="cd_duplicate_quote">Duplicate quote</string>
+    <string name="cd_open_quote">Open quote</string>
+</resources>

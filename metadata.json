@@ -1,0 +1,6 @@
+{
+  "name": "Casa Tiles",
+  "description": "Room visualizer, tile calculator, and PKR quote builder for Casa Tiles in Islamabad, Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
