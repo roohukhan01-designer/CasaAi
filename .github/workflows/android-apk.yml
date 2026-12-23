@@ -1,3 +1,4 @@
+# CI workflow for CasaAi Android debug APK
 name: Android APK Build
 
 on:
@@ -19,25 +20,19 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-
       - name: Set up JDK 21
         uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: '21'
-
       - name: Set up Android SDK
         uses: android-actions/setup-android@v3
-
       - name: Install Android SDK 37
         run: sdkmanager "platforms;android-37" "build-tools;37.0.0"
-
       - name: Make Gradle wrapper executable
         run: chmod +x ./gradlew
-
       - name: Build debug APK
         run: ./gradlew --no-daemon --stacktrace :app:assembleDebug
-
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
